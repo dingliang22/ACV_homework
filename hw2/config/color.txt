@@ -1,0 +1,6 @@
+method color
+threshold 0.45
+saturation_max 1
+closing_radius 0
+minimum_area 50
+low_ratio 1

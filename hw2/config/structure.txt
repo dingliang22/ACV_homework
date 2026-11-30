@@ -1,0 +1,6 @@
+method structure
+threshold 0.1
+saturation_max 1
+closing_radius 1
+minimum_area 500
+low_ratio 0.7
